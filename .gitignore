@@ -1,0 +1,19 @@
+# Environment Variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data Cache
+*.pkl
+dart_corp_code.pkl
+dart_corp_code_sorted.pkl
+
+# Output Files
+*.csv
+docs_cache/
+
+# OS
+.DS_Store
